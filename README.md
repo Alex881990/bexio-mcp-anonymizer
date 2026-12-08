@@ -58,3 +58,7 @@ MVP mit Testdaten. Offen sind die OAuth-Anbindung an die Bexio-API, ein Tool zum
 ---
 
 Alex Sierra · [alexsierra.ch](https://alexsierra.ch)
+
+## Entstehung
+
+Entwickelt im Juli 2026. Im Dezember 2026 auf GitHub veröffentlicht.
