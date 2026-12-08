@@ -1,0 +1,18 @@
+{
+  "name": "bexio-mcp-anonymizer",
+  "version": "1.0.0",
+  "description": "MCP-Server, der Kundendaten anonymisiert, bevor sie an ein LLM gehen (Bexio-Anbindung)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "Alex Sierra",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2",
+    "zod": "^4.4.3"
+  }
+}
